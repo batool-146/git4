@@ -1,4 +1,4 @@
 a=4
 b=9
 print (b)
-print (a)
+print (a+b+b)
